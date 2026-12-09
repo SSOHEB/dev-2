@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools==75.8.2", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packmeasure"
+version = "1.0.0"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+py-modules = ["packmeasure"]
